@@ -22,3 +22,8 @@ Publish all 100 episodes of **AntiGod NotGod Rhizombics** to Spotify, YouTube Po
 
 ## 4. Routing
 Canonical host: Mac Studio + Linux box; mirrors Mac Mini, MacBook Air. Git writes go through GbotAR0 · Agentastic Relay. This app never pushes `GbotAR0` itself.
+
+## Standing Voice Rule — ElevenLabs Creator (Locked 2026-12-03)
+- **Standard voice engine (all videos & podcasts moving forward):** Use **ElevenLabs AI** (owner's **Creator** subscription) via Chrome on the box.
+- **Voice selection:** Use female or male ElevenLabs voices in **French or English** as specified per project/episode.
+- **Auth boundary:** Any ElevenLabs Chrome sign-in happens only in a 1:1 owner chat, never in a group room; zero credentials or emails stored in public repos.

@@ -2,13 +2,21 @@
   "schema": "biolama.tasks/v1",
   "app": "antigod-notgod-rhizombics-podcast",
   "title": "AntiGod NotGod Rhizombics",
-  "tagline": "Real-Time Tri-Platform Direct Podcast Publishing: Spotify + YouTube + Apple Podcasts independent direct upload, sequential 100→001.",
+  "tagline": "Real-Time Tri-Platform Direct Podcast Publishing: Spotify + YouTube + Apple Podcasts independent direct upload, sequential 100\u2192001.",
   "ollama": "http://127.0.0.1:11434",
   "license": "MIT",
   "version": "1.0.0",
   "updated": "2026-12-03T19:05:00-05:00",
   "standing_rule": "Real-Time Tri-Platform Direct Podcast Publishing (no Spotify RSS dependency, sequential order)",
   "tasks": [
+    {
+      "id": "RP-P0-ELEVENLABS",
+      "priority": "P0",
+      "status": "in_progress",
+      "title": "ElevenLabs Creator voice pipeline (FR/EN female & male via Chrome)",
+      "notes": "Owner locked 2026-12-03: use ElevenLabs AI Creator subscription via Chrome on box for all videos & podcasts moving forward (female/male, French or English as specified).",
+      "updated": "2026-12-03"
+    },
     {
       "id": "RP-P0",
       "command": "apple-direct-next",
@@ -54,7 +62,7 @@
   "master_tasks": [
     {
       "id": "RP-P0",
-      "title": "Apple Podcasts independent direct-upload channel & real-time tri-platform sync (100→001 sequential, no RSS dependency)",
+      "title": "Apple Podcasts independent direct-upload channel & real-time tri-platform sync (100\u2192001 sequential, no RSS dependency)",
       "status": "in_progress",
       "priority": "P0",
       "group": "apple-direct"
@@ -75,21 +83,21 @@
     },
     {
       "id": "RP-01",
-      "title": "Spotify show created; 100–076 live (25/100)",
+      "title": "Spotify show created; 100\u2013076 live (25/100)",
       "status": "done",
       "priority": "P1",
       "group": "rhizombics-100"
     },
     {
       "id": "RP-02",
-      "title": "Spotify 075–001 sequentially (34 staged on box)",
+      "title": "Spotify 075\u2013001 sequentially (34 staged on box)",
       "status": "in_progress",
       "priority": "P1",
       "group": "rhizombics-100"
     },
     {
       "id": "RP-03",
-      "title": "Locate (Mini ~/tmp/rhizome100 unzip, iCloud zip AGNG-Rhizome-100-Videos-17-Folders.zip) or remake the 41 missing MP4s: 075–056 (20) and 046–026 (21)",
+      "title": "Locate (Mini ~/tmp/rhizome100 unzip, iCloud zip AGNG-Rhizome-100-Videos-17-Folders.zip) or remake the 41 missing MP4s: 075\u2013056 (20) and 046\u2013026 (21)",
       "status": "queued",
       "priority": "P0",
       "group": "rhizombics-100"
@@ -103,7 +111,7 @@
     },
     {
       "id": "RP-05",
-      "title": "YouTube 098–001 via daily 4:00 PM ET routine",
+      "title": "YouTube 098\u2013001 via daily 4:00 PM ET routine",
       "status": "routine",
       "priority": "P1",
       "group": "rhizombics-100"
@@ -124,7 +132,7 @@
     },
     {
       "id": "RP-08",
-      "title": "Decide narration for 075–001: original vs revoice (Ava)",
+      "title": "Decide narration for 075\u2013001: original vs revoice (Ava)",
       "status": "waiting_owner",
       "priority": "P2",
       "group": "rhizombics-100"
@@ -152,7 +160,7 @@
     },
     {
       "id": "AP-04",
-      "title": "Wire RHIZOME-BRIDGE.json + registry; sync 4 hosts + iCloud (GbotAR0 · Agentastic Relay)",
+      "title": "Wire RHIZOME-BRIDGE.json + registry; sync 4 hosts + iCloud (GbotAR0 \u00b7 Agentastic Relay)",
       "status": "queued",
       "priority": "P1",
       "group": "app-ledger"

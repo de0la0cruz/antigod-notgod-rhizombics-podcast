@@ -45,3 +45,8 @@ Use **local Ollama, Grok TUI and Cursor as much as possible** for planning, scri
 - One dated sentence per real action in `ledger/cosmos_chain.jsonl` (`antigod-notgod-rhizombics-podcast-ledger-1`). No force-push, zero deletions.
 - Hub pointer: `GbotAR0/apps/antigod-notgod-rhizombics-podcast/`. Bridge pointers only (`RHIZOME_BRIDGE.json`); no history merged.
 - This app is separate from `latest-in-ai` (frontier AI research only); podcast work never goes there.
+
+## Standing Voice Rule — ElevenLabs Creator (Locked 2026-12-03)
+- **Standard voice engine (all videos & podcasts moving forward):** Use **ElevenLabs AI** (owner's **Creator** subscription) via Chrome on the box.
+- **Voice selection:** Use female or male ElevenLabs voices in **French or English** as specified per project/episode.
+- **Auth boundary:** Any ElevenLabs Chrome sign-in happens only in a 1:1 owner chat, never in a group room; zero credentials or emails stored in public repos.

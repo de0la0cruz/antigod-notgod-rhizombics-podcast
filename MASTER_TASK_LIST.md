@@ -31,3 +31,7 @@ Status keys: `done` · `in_progress` · `blocked` · `waiting_owner` · `queued`
 | AP-02 | Hub folder `GbotAR0/apps/antigod-notgod-rhizombics-podcast/` staged (README, RHIZOME_BRIDGE.json, standalone.manifest.json, playcard.json, run.exe) | done (staged; GbotAR0 · Agentastic Relay pushes) |
 | AP-03 | Create GitHub repo `de0la0cruz/antigod-notgod-rhizombics-podcast` and push (needs Edgar's OK) | waiting_owner |
 | AP-04 | Wire into `RHIZOME-BRIDGE.json` and registry; sync Studio, Mini, Air, iCloud | queued (GbotAR0 · Agentastic Relay) |
+
+### P0 — ElevenLabs Creator Voice Pipeline (`RP-P0-ELEVENLABS`)
+- Generate all video and podcast narration moving forward via **ElevenLabs AI (Creator subscription)** in Chrome on the box using female or male voices in **French or English** as specified.
+- Apply across all 100 **AntiGod NotGod Rhizombics** episodes and future podcast/video series.
