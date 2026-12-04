@@ -1,0 +1,835 @@
+{
+ "schema": "latest-in-ai.podcast-tri-state/v1",
+ "show": "AntiGod NotGod Rhizombics",
+ "updated": "2026-12-03T19:05:00-05:00",
+ "order": "sequential 100 -> 001 on every platform",
+ "rule": "Real-Time Tri-Platform Direct Podcast Publishing (Spotify + YouTube + Apple Podcasts independent direct upload)",
+ "apple_channel": {
+  "mode": "direct_upload_no_rss",
+  "connect_path": "Apple Podcasts Connect > New Show > Add a show without an RSS feed > Episodes > Add (+) > Upload audio",
+  "independent_show_created": false,
+  "legacy_rss_draft_policy": "legacy RSS-based Apple draft left untouched (zero deletions); NOT published; no dependence on the Spotify RSS feed",
+  "prerequisites": [
+   "Apple Podcasters Program enrollment (owner decision; any purchase needs explicit owner approval)",
+   "audio-only file per episode (m4a/mp3/wav) extracted locally from video.mp4",
+   "episode title + description + artwork from the episode pack"
+  ]
+ },
+ "status_values": {
+  "spotify": [
+   "pending",
+   "live"
+  ],
+  "youtube": [
+   "pending",
+   "public"
+  ],
+  "apple_direct": [
+   "pending",
+   "uploaded",
+   "published"
+  ]
+ },
+ "episodes": [
+  {
+   "ep": 100,
+   "title": "An Open Form with Accountable Edges",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "public",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 99,
+   "title": "The Next Deed Is the Test",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "public",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 98,
+   "title": "The Modesty of a Finished Work",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 97,
+   "title": "Plurality Needs Standards of Encounter",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 96,
+   "title": "Contradiction Deserves an Address",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 95,
+   "title": "Recovery Begins with What Actually Happened",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 94,
+   "title": "Retirement Belongs to the Design",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 93,
+   "title": "The Future Needs Unspent Attention",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 92,
+   "title": "Revision Is a Visible Change of Mind",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 91,
+   "title": "History Is More Than a List of States",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 90,
+   "title": "The Reader Can Refuse the Offered Path",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 89,
+   "title": "Reach Is Not Understanding",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 88,
+   "title": "Publicness Changes the Obligation",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 87,
+   "title": "The Image Beside the Words",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 86,
+   "title": "Narration Is an Interpretation of Timing",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 85,
+   "title": "The Aphorism and Its Unfinished Work",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 84,
+   "title": "Many Entrances, Clear Returns",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 83,
+   "title": "The Essay Is a Temporary Center",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 82,
+   "title": "Explanation Must Risk Being Checked",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 81,
+   "title": "A New Essay Should Change the Conversation",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 80,
+   "title": "A Tool Should Make Its Losses Visible",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 79,
+   "title": "Failure Can Test the Boundary",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 78,
+   "title": "Resource Limits Belong Inside the Philosophy",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 77,
+   "title": "The Machine Should Keep Its Proper Modesty",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 76,
+   "title": "A Path Does Not Prove Its Shortcut",
+   "staged_on_box": true,
+   "spotify": "live",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 75,
+   "title": "An Explicit Link Is a Small Promise",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 74,
+   "title": "Retrieval Is Not Endorsement",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 73,
+   "title": "Structure Does Not Explain Intention",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 72,
+   "title": "Exchange Makes a Finding Reachable",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 71,
+   "title": "Expression Finds; Reading Interprets",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 70,
+   "title": "A Core Without a Throne",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 69,
+   "title": "The Pendulum Is Not Mere Indecision",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 68,
+   "title": "The Bird's Unfinished Lesson",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 67,
+   "title": "The Oak and the Uninterpreted",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 66,
+   "title": "The Rain of Possible Meanings",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 65,
+   "title": "The Thread Needs Slack",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 64,
+   "title": "The Crown of the Misread World",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 63,
+   "title": "The Leaf Refuses to Explain Everything",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 62,
+   "title": "Metaphor Opens; It Does Not Certify",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 61,
+   "title": "Atmosphere Is Not an Argument",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 60,
+   "title": "A Good Connection Leaves Room to Leave",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 59,
+   "title": "Refusal Can Preserve Possibility",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 58,
+   "title": "Harm Is Not Redeemed by an Elegant Pattern",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 57,
+   "title": "The Ethics of the Unclaimed Stranger",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 56,
+   "title": "The Common World Includes Unshared Meanings",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 55,
+   "title": "Responsibility Without Cosmic Centrality",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 54,
+   "title": "Care Is Not Exhaustive Monitoring",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 53,
+   "title": "The Vulnerable Change the Scale",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 52,
+   "title": "Consent Cannot Be Inferred from Resonance",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 51,
+   "title": "A Boundary Can Give a Relation Form",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 50,
+   "title": "Repair Should Have a Named Object",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 49,
+   "title": "Unknown Effects Require Reconciliation",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 48,
+   "title": "A Receipt Records; It Does Not Perform",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 47,
+   "title": "Completion Must Touch the World",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 46,
+   "title": "Gather the Evidence Where Responsibility Lives",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 45,
+   "title": "Readiness Is Not Mere Availability",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 44,
+   "title": "A Mirror Should Declare Its Limits",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 43,
+   "title": "Independence Is More Than Another Voice",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 42,
+   "title": "One Writer Is a Local Arrangement",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 41,
+   "title": "Compute Can Travel Without Authority",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 40,
+   "title": "Reading Coverage Is Part of the Argument",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 39,
+   "title": "Unknown Is Not an Empty Box to Fill",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 38,
+   "title": "The Cost of Losing Context",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 37,
+   "title": "The Archive Must Not Eat Its Own Echo",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 36,
+   "title": "A Canon Can Contain Disagreement",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 35,
+   "title": "A Title Does Not Prove a Status",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 34,
+   "title": "Preserve the Earlier Version",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 33,
+   "title": "Repetition Does Not Multiply Witnesses",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 32,
+   "title": "Citation Is an Invitation to Read",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 31,
+   "title": "Evidence Has a Location",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 30,
+   "title": "The Body Interrupts the Theory",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 29,
+   "title": "Grief Without a Claim of Possession",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 28,
+   "title": "The Scar as a Literary Figure",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 27,
+   "title": "Memory Is Not a Court of Final Appeal",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 26,
+   "title": "The Strange Generosity of Distance",
+   "staged_on_box": false,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 25,
+   "title": "Desire Does Not Finish the Relation",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 24,
+   "title": "A Repeated Pattern Is a New Encounter",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 23,
+   "title": "The Now Is a Meeting Place",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 22,
+   "title": "An Identity Made Answerable",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 21,
+   "title": "The Person Exceeds the Node",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 20,
+   "title": "The Registers Must Keep Talking",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 19,
+   "title": "Calibration Has Two Directions",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 18,
+   "title": "Feeling and Evidence",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 17,
+   "title": "Not Yet Is a Real Answer",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 16,
+   "title": "Returning Is Not Reversing",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 15,
+   "title": "From Decision to Deed",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 14,
+   "title": "From Maybe to Should I",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 13,
+   "title": "Consequence Changes the Register",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 12,
+   "title": "Discernment Is a Form of Strength",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 11,
+   "title": "The Work of the Possible",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 10,
+   "title": "The Right to Remain Unconnected",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 9,
+   "title": "An Honest Empty Space",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 8,
+   "title": "The Difference Between Nearness and Kinship",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 7,
+   "title": "Richness Without Totality",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 6,
+   "title": "The Edge Must Say What It Means",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 5,
+   "title": "A Node Has a History",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 4,
+   "title": "Begin Where You Can Answer",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 3,
+   "title": "More Than a Ladder",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 2,
+   "title": "The Map Is Not the Territory's Owner",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  },
+  {
+   "ep": 1,
+   "title": "A Connection Is a Question",
+   "staged_on_box": true,
+   "spotify": "pending",
+   "youtube": "pending",
+   "apple_direct": "pending"
+  }
+ ]
+}

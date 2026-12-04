@@ -1,0 +1,19 @@
+# Media, private config, receipts and secrets never enter git
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mov
+*.mp4
+*.m4a
+*.mp3
+*.wav
+.env
+.env.*
+config.local.json
+private/
+execution-log.md
+claude-backend.json
+.DS_Store
+__pycache__/
+*.pyc

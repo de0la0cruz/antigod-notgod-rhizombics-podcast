@@ -1,0 +1,176 @@
+{
+  "schema": "biolama.tasks/v1",
+  "app": "antigod-notgod-rhizombics-podcast",
+  "title": "AntiGod NotGod Rhizombics",
+  "tagline": "Real-Time Tri-Platform Direct Podcast Publishing: Spotify + YouTube + Apple Podcasts independent direct upload, sequential 100→001.",
+  "ollama": "http://127.0.0.1:11434",
+  "license": "MIT",
+  "version": "1.0.0",
+  "updated": "2026-12-03T19:05:00-05:00",
+  "standing_rule": "Real-Time Tri-Platform Direct Podcast Publishing (no Spotify RSS dependency, sequential order)",
+  "tasks": [
+    {
+      "id": "RP-P0",
+      "command": "apple-direct-next",
+      "title": "P0: Apple Podcasts independent direct-upload channel + real-time tri-platform sync (next sequential episode, no Spotify-RSS dependency)",
+      "status": "in_progress",
+      "priority": "P0"
+    },
+    {
+      "id": "RP-PLAN",
+      "command": "podcast-plan",
+      "title": "Plan the next sequential tri-platform publish checklist (Spotify + YouTube + Apple direct upload)",
+      "status": "routine",
+      "priority": "P0"
+    },
+    {
+      "id": "RP-STATUS",
+      "command": "podcast-status",
+      "title": "Summarize per-platform counts for episodes 100-001 and open gates",
+      "status": "routine",
+      "priority": "P1"
+    },
+    {
+      "id": "RP-VOICE",
+      "command": "voice-upgrade-plan",
+      "title": "Plan the <=$10/mo multilingual (incl. French) AI voice upgrade and the remake of the 41 missing MP4s (075-056, 046-026)",
+      "status": "queued",
+      "priority": "P1"
+    }
+  ],
+  "ledger": {
+    "chain_id": "antigod-notgod-rhizombics-podcast-ledger-1",
+    "path": "ledger/cosmos_chain.jsonl",
+    "verify": "python3 ledger/chain_cli.py verify"
+  },
+  "docs": [
+    "SOP.md",
+    "MODUS_OPERANDI.md",
+    "MASTER_TASK_LIST.md",
+    "CHANNELS_AND_LINKS.md",
+    "EPISODES_100_001.md",
+    "PLAYBOOK.md"
+  ],
+  "master_tasks": [
+    {
+      "id": "RP-P0",
+      "title": "Apple Podcasts independent direct-upload channel & real-time tri-platform sync (100→001 sequential, no RSS dependency)",
+      "status": "in_progress",
+      "priority": "P0",
+      "group": "apple-direct"
+    },
+    {
+      "id": "RP-P0a",
+      "title": "Edgar: Apple Podcasters Program enrollment + Apple sign-in (1:1 chat)",
+      "status": "waiting_owner",
+      "priority": "P0",
+      "group": "apple-direct"
+    },
+    {
+      "id": "RP-P0b",
+      "title": "Extract audio from staged video.mp4 locally for Apple",
+      "status": "queued",
+      "priority": "P0",
+      "group": "apple-direct"
+    },
+    {
+      "id": "RP-01",
+      "title": "Spotify show created; 100–076 live (25/100)",
+      "status": "done",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-02",
+      "title": "Spotify 075–001 sequentially (34 staged on box)",
+      "status": "in_progress",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-03",
+      "title": "Locate (Mini ~/tmp/rhizome100 unzip, iCloud zip AGNG-Rhizome-100-Videos-17-Folders.zip) or remake the 41 missing MP4s: 075–056 (20) and 046–026 (21)",
+      "status": "queued",
+      "priority": "P0",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-04",
+      "title": "YouTube playlist on @Daidalos_Zeus; 100, 099 public",
+      "status": "done",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-05",
+      "title": "YouTube 098–001 via daily 4:00 PM ET routine",
+      "status": "routine",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-06",
+      "title": "Legacy RSS-based Apple draft: untouched, never published",
+      "status": "done",
+      "priority": "P2",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-07",
+      "title": "Keep EPISODES_100_001.md + state json current after every batch",
+      "status": "routine",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-08",
+      "title": "Decide narration for 075–001: original vs revoice (Ava)",
+      "status": "waiting_owner",
+      "priority": "P2",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "AP-01",
+      "title": "Standalone repo + ledger VALID + scan CLEAN + SHA256SUMS OK",
+      "status": "done",
+      "priority": "P1",
+      "group": "app-ledger"
+    },
+    {
+      "id": "AP-02",
+      "title": "Hub folder GbotAR0/apps/antigod-notgod-rhizombics-podcast/ staged",
+      "status": "done",
+      "priority": "P1",
+      "group": "app-ledger"
+    },
+    {
+      "id": "AP-03",
+      "title": "Create GitHub repo de0la0cruz/antigod-notgod-rhizombics-podcast and push (needs Edgar OK)",
+      "status": "waiting_owner",
+      "priority": "P1",
+      "group": "app-ledger"
+    },
+    {
+      "id": "AP-04",
+      "title": "Wire RHIZOME-BRIDGE.json + registry; sync 4 hosts + iCloud (GbotAR0 · Agentastic Relay)",
+      "status": "queued",
+      "priority": "P1",
+      "group": "app-ledger"
+    },
+    {
+      "id": "RP-09",
+      "title": "Voice quality upgrade: multilingual AI voice (including French) at <= $10/month; local/free options first (edge-tts, open-source local TTS), compare, sample, then Edgar approves any spend",
+      "status": "queued",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    },
+    {
+      "id": "RP-10",
+      "title": "Tooling policy: use local Ollama, Grok TUI and Cursor as much as possible for planning, scripting, remakes and checks",
+      "status": "routine",
+      "priority": "P1",
+      "group": "rhizombics-100"
+    }
+  ],
+  "tooling_policy": "Use local Ollama, Grok TUI and Cursor as much as possible; cloud/paid only with Edgar's approval."
+}
