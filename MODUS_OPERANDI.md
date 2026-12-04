@@ -27,3 +27,25 @@ Canonical host: Mac Studio + Linux box; mirrors Mac Mini, MacBook Air. Git write
 - **Standard voice engine (all videos & podcasts moving forward):** Use **ElevenLabs AI** (owner's **Creator** subscription) via Chrome on the box.
 - **Voice selection:** Use female or male ElevenLabs voices in **French or English** as specified per project/episode.
 - **Auth boundary:** Any ElevenLabs Chrome sign-in happens only in a 1:1 owner chat, never in a group room; zero credentials or emails stored in public repos.
+
+
+## WRITE_FORWARD — ElevenLabs narration v1.0.0 (2026-12-03)
+
+All new video/podcast narration follows [the versioned Chrome playbook](docs/NARRATION_POLICY.v1.md).
+Use ElevenLabs through **Google Chrome**, natural synthetic AI female/male voices,
+French or English as requested; **both female and male for each two-voice episode**.
+Creator subscription is **user-reported** until the main agent checks the existing UI;
+quota remains unknown until observed. Optional API disabled, no API engine claimed,
+no unapproved/local voice substitution, purchases, or cloned-human claims.
+
+Record actual provider, voice IDs/names, language, model/version/settings (explicit
+unknowns allowed only where unavailable), script SHA-256, output audio SHA-256,
+consent/AI disclosure, quota observation and generation evidence. A specification is
+not generation. This supersedes earlier future-narration local/free TTS defaults;
+other local planning tools retain their roles. Existing approved French Anna + Richie
+Tekan cuts and all earlier approved assets remain valid, untouched and not rerendered.
+
+Mini adoption here is **guidance/config only**, not verified engine enforcement or
+four-host deployment. See `docs/narration-policy.v1.json` at this tree root. Main agent
+retains browser/publication ownership. No publication ledger, receipt, account-status,
+current pointer, running service, active media or queue is changed by this amendment.
