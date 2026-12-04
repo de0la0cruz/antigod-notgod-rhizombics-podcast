@@ -1,9 +1,9 @@
 # AntiGod NotGod Rhizombics: Episode Manifest 100 → 001
 
-Updated Thu Dec 3, 2026, 3:41 PM (America/Detroit).
+Updated Fri Dec 4, 2026, 4:57 PM (America/Detroit).
 
 Platform status:
-- **YouTube Podcast** ([playlist](https://www.youtube.com/playlist?list=PLPowP6Rd0NRY)): **100** and **099** are Public. Remaining **098–001** upload through the daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as YouTube's 24-hour cap resets.
+- **YouTube Podcast** ([playlist](https://www.youtube.com/playlist?list=PLPowP6Rd0NRY)): **100-076** public (25/100) as of Fri Dec 4, 2026, 4:57 PM (America/Detroit); 075-056 and 046-026 need MP4s staged before YouTube can continue in order; 055-047 and 025-001 are staged.
 - **Spotify** ([show](https://open.spotify.com/show/1RgMJ19ikHSEbOELYdpNH0)): **100–076** are live (25/100). **075–001** are staged: 34 ready on the box (001–025, 047–055), 41 pending transfer from Mini/iCloud (026–046, 056–075).
 - **Apple Podcasts Connect** ([show](https://podcastsconnect.apple.com/my-podcasts/show/antigod-notgod-rhizombics/d4529f08-defe-41eb-b1d9-37d036fadab2)): Draft created from RSS `https://anchor.fm/s/11aec97ec/podcast/rss`. Content Rights saved. Awaiting Apple processing and Publish. After Publish, all 100 episodes should appear; Apple is the only platform whose order is **random** (start with 100, then the remaining 99 shuffled, no gaps).
 
@@ -11,31 +11,31 @@ Caveat: 100–076 use a revoiced track (edge-tts Ava); 001–075 are the origina
 
 | # | Title | Box staging | Video source | Spotify | YouTube Podcast | Apple Podcasts |
 |---|---|---|---|---|---|---|
-| 100 | An Open Form with Accountable Edges | rhizome-youtube/100 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Public | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 099 | The Next Deed Is the Test | rhizome-youtube/099 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Public | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 098 | The Modesty of a Finished Work | rhizome-youtube/098 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 097 | Plurality Needs Standards of Encounter | rhizome-youtube/097 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 096 | Contradiction Deserves an Address | rhizome-youtube/096 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 095 | Recovery Begins with What Actually Happened | rhizome-youtube/095 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 094 | Retirement Belongs to the Design | rhizome-youtube/094 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 093 | The Future Needs Unspent Attention | rhizome-youtube/093 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 092 | Revision Is a Visible Change of Mind | rhizome-youtube/092 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 091 | History Is More Than a List of States | rhizome-youtube/091 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 090 | The Reader Can Refuse the Offered Path | rhizome-youtube/090 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 089 | Reach Is Not Understanding | rhizome-youtube/089 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 088 | Publicness Changes the Obligation | rhizome-youtube/088 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 087 | The Image Beside the Words | rhizome-youtube/087 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 086 | Narration Is an Interpretation of Timing | rhizome-youtube/086 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 085 | The Aphorism and Its Unfinished Work | rhizome-youtube/085 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 084 | Many Entrances, Clear Returns | rhizome-youtube/084 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 083 | The Essay Is a Temporary Center | rhizome-youtube/083 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 082 | Explanation Must Risk Being Checked | rhizome-youtube/082 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 081 | A New Essay Should Change the Conversation | rhizome-youtube/081 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 080 | A Tool Should Make Its Losses Visible | rhizome-youtube/080 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 079 | Failure Can Test the Boundary | rhizome-youtube/079 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 078 | Resource Limits Belong Inside the Philosophy | rhizome-youtube/078 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 077 | The Machine Should Keep Its Proper Modesty | rhizome-youtube/077 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
-| 076 | A Path Does Not Prove Its Shortcut | rhizome-youtube/076 | revoiced (edge-tts Ava) 3-4MB | LIVE (25/100) | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 100 | An Open Form with Accountable Edges | rhizome-youtube/100 | revoiced (edge-tts Ava) 3-4MB | public | Public | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 099 | The Next Deed Is the Test | rhizome-youtube/099 | revoiced (edge-tts Ava) 3-4MB | public | Public | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 098 | The Modesty of a Finished Work | rhizome-youtube/098 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 097 | Plurality Needs Standards of Encounter | rhizome-youtube/097 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 096 | Contradiction Deserves an Address | rhizome-youtube/096 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 095 | Recovery Begins with What Actually Happened | rhizome-youtube/095 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 094 | Retirement Belongs to the Design | rhizome-youtube/094 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 093 | The Future Needs Unspent Attention | rhizome-youtube/093 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 092 | Revision Is a Visible Change of Mind | rhizome-youtube/092 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 091 | History Is More Than a List of States | rhizome-youtube/091 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 090 | The Reader Can Refuse the Offered Path | rhizome-youtube/090 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 089 | Reach Is Not Understanding | rhizome-youtube/089 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 088 | Publicness Changes the Obligation | rhizome-youtube/088 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 087 | The Image Beside the Words | rhizome-youtube/087 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 086 | Narration Is an Interpretation of Timing | rhizome-youtube/086 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 085 | The Aphorism and Its Unfinished Work | rhizome-youtube/085 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 084 | Many Entrances, Clear Returns | rhizome-youtube/084 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 083 | The Essay Is a Temporary Center | rhizome-youtube/083 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 082 | Explanation Must Risk Being Checked | rhizome-youtube/082 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 081 | A New Essay Should Change the Conversation | rhizome-youtube/081 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 080 | A Tool Should Make Its Losses Visible | rhizome-youtube/080 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 079 | Failure Can Test the Boundary | rhizome-youtube/079 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 078 | Resource Limits Belong Inside the Philosophy | rhizome-youtube/078 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 077 | The Machine Should Keep Its Proper Modesty | rhizome-youtube/077 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+| 076 | A Path Does Not Prove Its Shortcut | rhizome-youtube/076 | revoiced (edge-tts Ava) 3-4MB | public | Queued — daily routine `YouTube AntiGod NotGod Rhizombics daily upload` (4:00 PM ET) as the 24-hour cap resets | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
 | 075 | An Explicit Link Is a Small Promise | meta only: rhizome-staging-075-001/meta-pending/075 | MISSING on box (source: Mini ~/tmp/rhizome100 / iCloud zip) | PENDING transfer (Mini/iCloud) | Queued (same 4:00 PM ET routine; blocked on MP4 transfer) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
 | 074 | Retrieval Is Not Endorsement | meta only: rhizome-staging-075-001/meta-pending/074 | MISSING on box (source: Mini ~/tmp/rhizome100 / iCloud zip) | PENDING transfer (Mini/iCloud) | Queued (same 4:00 PM ET routine; blocked on MP4 transfer) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
 | 073 | Structure Does Not Explain Intention | meta only: rhizome-staging-075-001/meta-pending/073 | MISSING on box (source: Mini ~/tmp/rhizome100 / iCloud zip) | PENDING transfer (Mini/iCloud) | Queued (same 4:00 PM ET routine; blocked on MP4 transfer) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
@@ -111,3 +111,33 @@ Caveat: 100–076 use a revoiced track (edge-tts Ava); 001–075 are the origina
 | 003 | More Than a Ladder | rhizome-youtube/003 | original ChatGPT narration (~20-36MB) | STAGED on box (075–001: 34 ready, 41 pending) | Queued (same 4:00 PM ET routine; staged on box) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
 | 002 | The Map Is Not the Territory's Owner | rhizome-youtube/002 | original ChatGPT narration (~20-36MB) | STAGED on box (075–001: 34 ready, 41 pending) | Queued (same 4:00 PM ET routine; staged on box) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
 | 001 | A Connection Is a Question | rhizome-youtube/001 | original ChatGPT narration (~20-36MB) | STAGED on box (075–001: 34 ready, 41 pending) | Queued (same 4:00 PM ET routine; staged on box) | Draft from Spotify RSS; Content Rights saved; awaiting processing & Publish |
+
+## YouTube Podcast episode URLs (Public)
+
+| # | URL |
+|---|---|
+| 100 | https://youtube.com/shorts/6m88wzgNGXg |
+| 099 | https://youtube.com/shorts/pWohN-HbkPE |
+| 098 | https://youtube.com/shorts/c438ADhF2Rw |
+| 097 | https://youtube.com/shorts/e5UjpNa5e2o |
+| 096 | https://youtube.com/shorts/vTdfvfpNYA4 |
+| 095 | https://youtube.com/shorts/HHRK3Nn_Vhs |
+| 094 | https://youtube.com/shorts/J_GUVnJ2iJo |
+| 093 | https://youtube.com/shorts/iqMD9IxXf2o |
+| 092 | https://youtube.com/shorts/rRmX4jatFss |
+| 091 | https://youtube.com/shorts/aOJ3dSQ_W2Q |
+| 090 | https://youtube.com/shorts/XJBtnknih_M |
+| 089 | https://youtube.com/shorts/iST8YtJ8vqw |
+| 088 | https://youtube.com/shorts/hFsK8UwtbxU |
+| 087 | https://youtube.com/shorts/RpBtfyQH5gg |
+| 086 | https://youtube.com/shorts/mAbWliqcSLg |
+| 085 | https://youtube.com/shorts/xQ4HA-mNCqY |
+| 084 | https://youtube.com/shorts/3l4pTgtos3I |
+| 083 | https://youtube.com/shorts/dyzPdL9kRcc |
+| 082 | https://youtube.com/shorts/BJoS50tiKNw |
+| 081 | https://youtube.com/shorts/94xJX0lMqzw |
+| 080 | https://youtube.com/shorts/_i9pwaswYXk |
+| 079 | https://youtube.com/shorts/igjnm1kWg8A |
+| 078 | https://youtube.com/shorts/g0x97dI9h6k |
+| 077 | https://youtube.com/shorts/hE0KcOIW4OY |
+| 076 | https://youtube.com/shorts/gVuhTPZucB4 |

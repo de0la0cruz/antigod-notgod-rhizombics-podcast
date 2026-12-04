@@ -1,7 +1,7 @@
 {
  "schema": "latest-in-ai.podcast-tri-state/v1",
  "show": "AntiGod NotGod Rhizombics",
- "updated": "2026-12-03T19:05:00-05:00",
+ "updated": "2026-12-04T17:02:38-05:00",
  "order": "sequential 100 -> 001 on every platform",
  "rule": "Real-Time Tri-Platform Direct Podcast Publishing (Spotify + YouTube + Apple Podcasts independent direct upload)",
  "apple_channel": {
@@ -52,7 +52,7 @@
    "title": "The Modesty of a Finished Work",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -60,7 +60,7 @@
    "title": "Plurality Needs Standards of Encounter",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -68,7 +68,7 @@
    "title": "Contradiction Deserves an Address",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -76,7 +76,7 @@
    "title": "Recovery Begins with What Actually Happened",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -84,7 +84,7 @@
    "title": "Retirement Belongs to the Design",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -92,7 +92,7 @@
    "title": "The Future Needs Unspent Attention",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -100,7 +100,7 @@
    "title": "Revision Is a Visible Change of Mind",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -108,7 +108,7 @@
    "title": "History Is More Than a List of States",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -116,7 +116,7 @@
    "title": "The Reader Can Refuse the Offered Path",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -124,7 +124,7 @@
    "title": "Reach Is Not Understanding",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -132,7 +132,7 @@
    "title": "Publicness Changes the Obligation",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -140,7 +140,7 @@
    "title": "The Image Beside the Words",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -148,7 +148,7 @@
    "title": "Narration Is an Interpretation of Timing",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -156,7 +156,7 @@
    "title": "The Aphorism and Its Unfinished Work",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -164,7 +164,7 @@
    "title": "Many Entrances, Clear Returns",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -172,7 +172,7 @@
    "title": "The Essay Is a Temporary Center",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -180,7 +180,7 @@
    "title": "Explanation Must Risk Being Checked",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -188,7 +188,7 @@
    "title": "A New Essay Should Change the Conversation",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -196,7 +196,7 @@
    "title": "A Tool Should Make Its Losses Visible",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -204,7 +204,7 @@
    "title": "Failure Can Test the Boundary",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -212,7 +212,7 @@
    "title": "Resource Limits Belong Inside the Philosophy",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -220,7 +220,7 @@
    "title": "The Machine Should Keep Its Proper Modesty",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {
@@ -228,7 +228,7 @@
    "title": "A Path Does Not Prove Its Shortcut",
    "staged_on_box": true,
    "spotify": "live",
-   "youtube": "pending",
+   "youtube": "public",
    "apple_direct": "pending"
   },
   {

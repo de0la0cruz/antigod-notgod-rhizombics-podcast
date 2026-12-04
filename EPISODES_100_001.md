@@ -1,11 +1,11 @@
 # AntiGod NotGod Rhizombics: Episode Manifest 100 → 001
 
-Updated Thu Dec 3, 2026, 7:05 PM (America/Detroit). Machine-readable twin: [`state/tri_platform_state.json`](state/tri_platform_state.json) (the planner reads that file; `--mark` updates it).
+Updated Fri Dec 4, 2026, 4:57 PM (America/Detroit). Machine-readable twin: [`state/tri_platform_state.json`](state/tri_platform_state.json) (the planner reads that file; `--mark` updates it).
 Order on **every** platform is sequential, 100 → 001.
 
 Platform status:
 - **Spotify** ([show](https://open.spotify.com/show/1RgMJ19ikHSEbOELYdpNH0)): **100–076** live (25/100); 075–001 to upload (34 staged on the box: 001–025, 047–055; 41 pending transfer: 026–046, 056–075).
-- **YouTube Podcast** ([playlist](https://www.youtube.com/playlist?list=PLPowP6Rd0NRY)): **100** and **099** public (2/100); 098–001 via the daily 4:00 PM ET routine (24-hour upload cap).
+- **YouTube Podcast** ([playlist](https://www.youtube.com/playlist?list=PLPowP6Rd0NRY)): **100-076** public (25/100) as of Fri Dec 4, 2026, 4:57 PM (America/Detroit); 075-056 and 046-026 need MP4s staged before YouTube can continue in order; 055-047 and 025-001 are staged.
 - **Apple Podcasts**: **independent direct per-episode upload** (Podcasts Connect, "Add a show without an RSS feed"). Independent show **not yet created**; 0/100 uploaded. No dependence on the Spotify RSS feed.
 
 Caveat: 100–076 use a revoiced track (edge-tts Ava); 075–001 are the original ChatGPT-narrated renders. Decide before upload whether to revoice 075–001 (task RP-08).
@@ -14,29 +14,29 @@ Caveat: 100–076 use a revoiced track (edge-tts Ava); 075–001 are the origina
 |---|---|---|---|---|---|
 | 100 | An Open Form with Accountable Edges | yes | live | public | pending |
 | 099 | The Next Deed Is the Test | yes | live | public | pending |
-| 098 | The Modesty of a Finished Work | yes | live | pending | pending |
-| 097 | Plurality Needs Standards of Encounter | yes | live | pending | pending |
-| 096 | Contradiction Deserves an Address | yes | live | pending | pending |
-| 095 | Recovery Begins with What Actually Happened | yes | live | pending | pending |
-| 094 | Retirement Belongs to the Design | yes | live | pending | pending |
-| 093 | The Future Needs Unspent Attention | yes | live | pending | pending |
-| 092 | Revision Is a Visible Change of Mind | yes | live | pending | pending |
-| 091 | History Is More Than a List of States | yes | live | pending | pending |
-| 090 | The Reader Can Refuse the Offered Path | yes | live | pending | pending |
-| 089 | Reach Is Not Understanding | yes | live | pending | pending |
-| 088 | Publicness Changes the Obligation | yes | live | pending | pending |
-| 087 | The Image Beside the Words | yes | live | pending | pending |
-| 086 | Narration Is an Interpretation of Timing | yes | live | pending | pending |
-| 085 | The Aphorism and Its Unfinished Work | yes | live | pending | pending |
-| 084 | Many Entrances, Clear Returns | yes | live | pending | pending |
-| 083 | The Essay Is a Temporary Center | yes | live | pending | pending |
-| 082 | Explanation Must Risk Being Checked | yes | live | pending | pending |
-| 081 | A New Essay Should Change the Conversation | yes | live | pending | pending |
-| 080 | A Tool Should Make Its Losses Visible | yes | live | pending | pending |
-| 079 | Failure Can Test the Boundary | yes | live | pending | pending |
-| 078 | Resource Limits Belong Inside the Philosophy | yes | live | pending | pending |
-| 077 | The Machine Should Keep Its Proper Modesty | yes | live | pending | pending |
-| 076 | A Path Does Not Prove Its Shortcut | yes | live | pending | pending |
+| 098 | The Modesty of a Finished Work | yes | live | public | pending |
+| 097 | Plurality Needs Standards of Encounter | yes | live | public | pending |
+| 096 | Contradiction Deserves an Address | yes | live | public | pending |
+| 095 | Recovery Begins with What Actually Happened | yes | live | public | pending |
+| 094 | Retirement Belongs to the Design | yes | live | public | pending |
+| 093 | The Future Needs Unspent Attention | yes | live | public | pending |
+| 092 | Revision Is a Visible Change of Mind | yes | live | public | pending |
+| 091 | History Is More Than a List of States | yes | live | public | pending |
+| 090 | The Reader Can Refuse the Offered Path | yes | live | public | pending |
+| 089 | Reach Is Not Understanding | yes | live | public | pending |
+| 088 | Publicness Changes the Obligation | yes | live | public | pending |
+| 087 | The Image Beside the Words | yes | live | public | pending |
+| 086 | Narration Is an Interpretation of Timing | yes | live | public | pending |
+| 085 | The Aphorism and Its Unfinished Work | yes | live | public | pending |
+| 084 | Many Entrances, Clear Returns | yes | live | public | pending |
+| 083 | The Essay Is a Temporary Center | yes | live | public | pending |
+| 082 | Explanation Must Risk Being Checked | yes | live | public | pending |
+| 081 | A New Essay Should Change the Conversation | yes | live | public | pending |
+| 080 | A Tool Should Make Its Losses Visible | yes | live | public | pending |
+| 079 | Failure Can Test the Boundary | yes | live | public | pending |
+| 078 | Resource Limits Belong Inside the Philosophy | yes | live | public | pending |
+| 077 | The Machine Should Keep Its Proper Modesty | yes | live | public | pending |
+| 076 | A Path Does Not Prove Its Shortcut | yes | live | public | pending |
 | 075 | An Explicit Link Is a Small Promise | NO (pull from Mini/iCloud zip) | pending | pending | pending |
 | 074 | Retrieval Is Not Endorsement | NO (pull from Mini/iCloud zip) | pending | pending | pending |
 | 073 | Structure Does Not Explain Intention | NO (pull from Mini/iCloud zip) | pending | pending | pending |
@@ -112,3 +112,33 @@ Caveat: 100–076 use a revoiced track (edge-tts Ava); 075–001 are the origina
 | 003 | More Than a Ladder | yes | pending | pending | pending |
 | 002 | The Map Is Not the Territory's Owner | yes | pending | pending | pending |
 | 001 | A Connection Is a Question | yes | pending | pending | pending |
+
+## YouTube Podcast episode URLs (Public)
+
+| # | URL |
+|---|---|
+| 100 | https://youtube.com/shorts/6m88wzgNGXg |
+| 099 | https://youtube.com/shorts/pWohN-HbkPE |
+| 098 | https://youtube.com/shorts/c438ADhF2Rw |
+| 097 | https://youtube.com/shorts/e5UjpNa5e2o |
+| 096 | https://youtube.com/shorts/vTdfvfpNYA4 |
+| 095 | https://youtube.com/shorts/HHRK3Nn_Vhs |
+| 094 | https://youtube.com/shorts/J_GUVnJ2iJo |
+| 093 | https://youtube.com/shorts/iqMD9IxXf2o |
+| 092 | https://youtube.com/shorts/rRmX4jatFss |
+| 091 | https://youtube.com/shorts/aOJ3dSQ_W2Q |
+| 090 | https://youtube.com/shorts/XJBtnknih_M |
+| 089 | https://youtube.com/shorts/iST8YtJ8vqw |
+| 088 | https://youtube.com/shorts/hFsK8UwtbxU |
+| 087 | https://youtube.com/shorts/RpBtfyQH5gg |
+| 086 | https://youtube.com/shorts/mAbWliqcSLg |
+| 085 | https://youtube.com/shorts/xQ4HA-mNCqY |
+| 084 | https://youtube.com/shorts/3l4pTgtos3I |
+| 083 | https://youtube.com/shorts/dyzPdL9kRcc |
+| 082 | https://youtube.com/shorts/BJoS50tiKNw |
+| 081 | https://youtube.com/shorts/94xJX0lMqzw |
+| 080 | https://youtube.com/shorts/_i9pwaswYXk |
+| 079 | https://youtube.com/shorts/igjnm1kWg8A |
+| 078 | https://youtube.com/shorts/g0x97dI9h6k |
+| 077 | https://youtube.com/shorts/hE0KcOIW4OY |
+| 076 | https://youtube.com/shorts/gVuhTPZucB4 |

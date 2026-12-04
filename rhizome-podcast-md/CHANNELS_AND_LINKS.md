@@ -7,7 +7,7 @@ Updated Thu Dec 3, 2026, 3:41 PM (America/Detroit).
 |---|---|---|
 | Spotify (show) | https://open.spotify.com/show/1RgMJ19ikHSEbOELYdpNH0 | Show ID `1RgMJ19ikHSEbOELYdpNH0`; **100–076** live (25/100); account [owner account, email scrubbed] |
 | RSS feed (Spotify for Creators / Anchor) | https://anchor.fm/s/11aec97ec/podcast/rss | Feed Apple Podcasts reads |
-| YouTube Podcast (playlist) | https://www.youtube.com/playlist?list=PLPowP6Rd0NRY | Channel `@Daidalos_Zeus` (`UCu8m4hZOpTtpmazTa3WffRg`); **100** and **099** Public; Episode 100: https://youtube.com/shorts/6m88wzgNGXg; remaining 098–001 via daily routine `YouTube AntiGod NotGod Rhizombics daily upload` at 4:00 PM ET |
+| YouTube Podcast (playlist) | https://www.youtube.com/playlist?list=PLPowP6Rd0NRY | Channel `@Daidalos_Zeus` (`UCu8m4hZOpTtpmazTa3WffRg`); **100-076** Public (25/100, Fri Dec 4, 2026, 4:57 PM (America/Detroit)); continues in order once 075-056 are staged; per-episode URLs in EPISODES_100_001.md |
 | Apple Podcasts Connect | https://podcastsconnect.apple.com/my-podcasts/show/antigod-notgod-rhizombics/d4529f08-defe-41eb-b1d9-37d036fadab2 | Account [owner account, email scrubbed]. Draft created from the Spotify RSS; Content Rights saved; awaiting Apple processing & Publish. After Publish, all 100 episodes post via RSS in **random order** (Apple only). |
 
 ## Other posting lanes (AGNG Rhizome shorts)
